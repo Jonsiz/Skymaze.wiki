@@ -1,3 +1,2 @@
 # Project Manifesto
-
-Right here will be the description of the level, once I make it.
+The level is intended as both a maze and a gauntlet. It's major features encompass a two large battle arenas, one of which is an elevator. The player must explore the second floor finding both the silver and gold keys, undergoing its challenges.
