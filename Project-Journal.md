@@ -6,3 +6,7 @@ The level, still unnamed as of me writing this, is designed as a sort of maze/ga
 ![](https://user-images.githubusercontent.com/44684367/80519904-52edec00-894e-11ea-915d-02a064ef8897.png)
 
 The level is now named Skymaze. It's been a challenge to build. Especially given the timespan to work on it, however I feel pretty confident in it. On my playthroughs the level takes on average two minutes on a run where you know where to go. I have decided to start it off with a little of what to expect. The player starts with a horde of soldiers attempting to gun them down. There's pillars to the left and right they can use as cover however. I go over more in my [video](https://youtu.be/-i4zbPhkZV8).
+
+## Journal Entry Three - 5/7/20 - 10:41am
+
+I had some feedback regarding the level, and some of my own personal issues with it, mostly I just wanted to pull out some of the tight corridors and make them a bit brighter. Otherwise everything seems to be on schedule. My main concern right now is getting ahead of the curve and focusing on texturing, which I believe may be a bit of challenge considering the time constraints. Otherwise, all is well.
