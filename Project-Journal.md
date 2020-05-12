@@ -10,3 +10,8 @@ The level is now named Skymaze. It's been a challenge to build. Especially given
 ## Journal Entry Three - 5/7/20 - 10:41am
 
 I had some feedback regarding the level, and some of my own personal issues with it, mostly I just wanted to pull out some of the tight corridors and make them a bit brighter. Otherwise everything seems to be on schedule. My main concern right now is getting ahead of the curve and focusing on texturing, which I believe may be a bit of challenge considering the time constraints. Otherwise, all is well.
+
+## Journal Entry Four - 5/12/20 - 01:00pm
+Texturing is done and the [video](https://youtu.be/3DsZatSMrQc) is out.
+
+Opened up a few more hallways and changed the layout of the button in the boss room to prevent the player from opening the secret doors before fighting the boss, as you previously had an angle from the overlook where you could fire on the button and bypass the boss entirely via sequence breaking.
